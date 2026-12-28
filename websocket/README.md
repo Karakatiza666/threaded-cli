@@ -4,8 +4,8 @@ WebSocket clients and servers for [threaded-cli](../README.md), as a Roc package
 
 ```roc
 app [main!] {
-	pf: platform "https://github.com/Karakatiza666/threaded-cli/releases/download/threaded-cli-0.1.0/BCmVqSd2DEiQLAwuiZazASsWmxanNUMZqroN5UdS93h2.tar.zst",
-	websocket: "https://github.com/Karakatiza666/threaded-cli/releases/download/websocket-0.1.1/websocket-5gH6UDNwU67hgGevWpuyAFckQez53U13NjQNjGi43EPU.tar.zst",
+	pf: platform "https://github.com/Karakatiza666/threaded-cli/releases/download/threaded-cli-0.1.1/F9mJ4woy6RgojKJvyvivJEET5d7McdACd9o2X9AWPEty.tar.zst",
+	websocket: "https://github.com/Karakatiza666/threaded-cli/releases/download/websocket-0.1.2/websocket-*.tar.zst",
 }
 ```
 
@@ -13,6 +13,7 @@ The app must name exactly the platform release that the package was made for:
 
 | websocket | threaded-cli | Targets |
 | --- | --- | --- |
+| `websocket-0.1.2` | `threaded-cli-0.1.1` | Linux x64 and ARM64, Windows x64. The package is not tested on macOS |
 | `websocket-0.1.1` | `threaded-cli-0.1.0` | Linux x64 and ARM64, Windows x64 |
 | `websocket-0.1.0` | `threaded-cli-0.1.0` | Linux x64 and ARM64, Windows x64 |
 
@@ -77,6 +78,10 @@ ws.close!()?
 Each release has the API documentation as `websocket-docs.tar.gz`. For a checkout, run `roc docs package/main.roc`.
 
 ## Changes
+
+0.1.2:
+
+- For `threaded-cli-0.1.1`, which adds hosts for macOS. This package is not tested on macOS yet. The API is the same.
 
 0.1.1:
 

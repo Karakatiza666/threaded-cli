@@ -1,5 +1,5 @@
 ## Enable terminal raw mode, read one key, and restore normal behavior.
-app [main!] { pf: platform "https://github.com/Karakatiza666/threaded-cli/releases/download/threaded-cli-0.1.0/BCmVqSd2DEiQLAwuiZazASsWmxanNUMZqroN5UdS93h2.tar.zst" }
+app [main!] { pf: platform "https://github.com/Karakatiza666/threaded-cli/releases/download/threaded-cli-0.1.1/F9mJ4woy6RgojKJvyvivJEET5d7McdACd9o2X9AWPEty.tar.zst" }
 
 import pf.OsStr
 import pf.Stdout

@@ -70,7 +70,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Add macos-26 and macos-26-intel with a platform release that has their hosts.
+        # macos-26 and macos-26-intel are not here yet. The platform has hosts for them from 0.1.1.
         os: [ubuntu-24.04, ubuntu-24.04-arm, windows-2025]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
