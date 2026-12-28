@@ -26,7 +26,7 @@ import http.Response
 ## Use [Wait] to react to whichever finishes first, or to data on a socket or a
 ## time beside them.
 ##
-## Requests default to `User-Agent: roc-threaded-cli/0.1.0`. An explicit
+## Requests default to `User-Agent: roc-threaded-cli/0.1.1`. An explicit
 ## `User-Agent` is kept regardless of header-name casing. A non-empty body
 ## defaults to `Content-Type: text/plain`; an empty body adds no content type.
 ## Explicit `Content-Type` headers are always kept.
@@ -521,7 +521,7 @@ request_with_defaults = |request| {
 	with_agent = if headers.any(|header| header.name.with_ascii_lowercased() == "user-agent") {
 		headers
 	} else {
-		headers.append({ name: "User-Agent", value: "roc-threaded-cli/0.1.0" })
+		headers.append({ name: "User-Agent", value: "roc-threaded-cli/0.1.1" })
 	}
 	resolved = if !Request.body(request).is_empty() and !headers.any(|header| header.name.with_ascii_lowercased() == "content-type") {
 		with_agent.append({ name: "Content-Type", value: "text/plain" })
@@ -533,7 +533,7 @@ request_with_defaults = |request| {
 
 expect {
 	request = request_with_defaults(Request.from_method(GET))
-	request.headers() == [{ name: "User-Agent", value: "roc-threaded-cli/0.1.0" }]
+	request.headers() == [{ name: "User-Agent", value: "roc-threaded-cli/0.1.1" }]
 }
 expect {
 	request = request_with_defaults(Request.from_method(POST).with_body([1]))
